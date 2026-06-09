@@ -1,0 +1,19 @@
+Place the datasets in this folder before running the notebook.
+
+Expected files:
+
+1. historical_data.csv
+   → Historical trader transaction dataset
+
+2. fear_greed_index.csv
+   → Bitcoin Fear & Greed Index dataset
+
+Folder structure:
+
+data/
+├── historical_data.csv
+└── fear_greed_index.csv
+
+After adding datasets, run:
+
+prime_trade_analysis.ipynb

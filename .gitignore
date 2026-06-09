@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+
+# VS Code
+.vscode/
+
+# Ignore datasets
+data/*.csv
+
+# Ignore generated output dataset
+final_merged_dataset.csv
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
